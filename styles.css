@@ -1,0 +1,160 @@
+body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-color: rgb(74, 100, 123);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1, p, div{
+  margin: 0;
+  padding: 0;
+}
+
+h1{
+  font-size: 50px;
+  margin-bottom: 50px;
+  margin-top: 20px;
+  padding: 10px 15px;
+  align-self: center;
+  color: hsl(208, 25%, 30%);
+  background-color: rgb(221, 185, 4);
+  box-shadow:5px 15px 20px rgba(0, 0, 0, 0.25);
+}
+
+.container{
+  color: white;
+  height: 100vh;
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+}
+
+.play-btn-container{
+  display: flex;
+  justify-content: space-between;
+}
+
+.play-btn{
+  height: 150px;
+  width: 150px;
+  border: 1px solid white;
+  font-size: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-bottom: 50px;
+  box-shadow: 5px 15px 20px rgba(0, 0, 0, 0.25);
+  background-color: hsl(208, 25%, 30%);
+  cursor: pointer;
+}
+
+.play-btn:active{
+  background-color: hsl(208, 25%, 35%);
+}
+
+.game-declaration{
+  display: flex;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.win-class{
+  color: rgb(13, 237, 13);
+}
+
+.tie-class{
+  color: rgb(221, 185, 4);
+}
+
+.lose-class{
+  color: rgb(255, 20, 20);
+}
+
+.choices-made{
+  display: flex;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.score-board-win{
+  color: rgb(13, 237, 13);
+}
+
+.score-board-loss{
+  color: rgb(250, 5, 5);
+}
+
+.score-board-tie{
+  color: rgb(221, 185, 4);
+}
+
+.score-board{
+  display: flex;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.reset-btn{
+  padding: 15px 20px;
+  margin: 0 auto;
+  background-color: rgb(221, 185, 4);
+  border: none;
+  color: hsl(208, 25%, 30%);
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  box-shadow: 5px 15px 20px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.reset-btn:active{
+  background-color: hsl(50, 96%, 49%);
+}
+
+@media screen and (max-width: 768px){
+  h1{
+    margin-top: 0;
+    font-size: 38px;
+    width: 100%;
+    text-align: center;
+    font-weight: bolder;
+    margin-bottom: 30px;
+  }
+  .container{
+    width: 100vw;
+  }
+  .play-btn-container{
+    flex-flow: row wrap;
+    justify-content: space-around;
+  }
+  .play-btn{
+    height: 140px;
+    width: 140px;
+    font-size: 60px;
+    margin-bottom: 30px;
+  }
+  .game-declaration{
+    margin-bottom: 30px;
+    padding: 5px;
+    font-size: 35px;
+  }
+  .choices-made{
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .reset-btn{
+    padding: 17px 22px;
+    font-size: 22px;
+  }
+}
